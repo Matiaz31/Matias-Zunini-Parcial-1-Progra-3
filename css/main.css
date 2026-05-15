@@ -1,0 +1,143 @@
+*{
+    box-sizing: border-box;
+}
+
+main{
+    display: grid;
+
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr;
+
+    grid-template-areas:
+        "header header"
+        "nav principal";
+    gap: 4px;
+
+    min-height: 100vh;
+    padding: 5px;
+
+}
+
+body{
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-color: #222;
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+button:hover{
+    background-color: #444;
+}
+
+#cartas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+
+}
+
+@media screen and (max-width: 900px){
+    #cartas{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (max-width: 550px){
+    main{
+        grid-template-columns: 1fr;
+        grid-template-areas:
+        "header"
+        "nav"
+        "principal";
+    }
+
+    #cartas{
+        grid-template-columns: 1fr;
+    }
+}
+
+#cartas img{
+    width: 100%;
+    height: auto;
+    transition: 0.1s;
+}
+
+#cartas img:hover{
+    transform: scale(1.04);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.8);
+}
+
+#cartas > div{
+    height: fit-content;
+    background-color: rgb(192, 192, 192);
+    border-radius: 4px;
+    padding: 10px;
+    transition: 0.2s;
+    
+}
+
+#cartas h2{
+    font-size: 25px;
+    margin-bottom: 10px;
+    min-height: 60px;
+}
+
+#cartas p{
+    font-weight: bold;
+
+}
+
+#cartas img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+#cartas button{
+    margin-top: auto;
+}
+
+header{
+    grid-area: header;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+#panel-izquierda{
+    grid-area: nav;
+    background-color: #333;
+    padding: 15px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    height: fit-content;
+}
+
+#panel-izquierda a{
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    padding: 4px;
+    transition: 0.2s;
+}
+
+#panel-izquierda a:hover{
+    background-color: #444;
+}
+
+#principal{
+    grid-area: principal;
+}

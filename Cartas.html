@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Simulacro PP - 2024</title>
+  </head>
+  <body>
+    <main class="m-2">
+        <!--La sección main se comporte como una grilla de dos filas y dos columnas. La sección header debe ocupar la primera fila. La sección nav debe ocupar la primer columna de la segunda fila. La sección con id=principal debe ocupar la segunda columna de la segunda fila. -->
+      <header>
+        <h1>Inicio</h1>
+        <h3>Simulacro PP - Programación III - 2024</h3>
+      </header>
+      <nav id="panel-izquierda">
+        <a href="./Cartas.html">Inicio</a>
+        <a href="./guardados.html">Guardados</a>
+      </nav>
+      <section id="principal">
+        <div id="cartas">
+          <!-- La div con id=cartas debe mostrar a sus elementos hijos en filas de cuatro columnas. Cuando la pantalla mida menos de 900 pixeles, deben ser dos columnas. Cuando la pantalla mida menos de 550 pixeles, debe ser una sola columna.  -->
+
+        </div>
+        <button id="anterior">Página anterior</button>
+        <button id="siguiente">Página siguiente</button>
+      </section>
+    </main>
+    <script src="js/carta.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
